@@ -4,8 +4,9 @@ use anchor_lang::prelude::*;
 #[derive(InitSpace)]
 pub struct Offer {
     pub id: u64,
-    pub maker: PubKey,
-    pub token_mint_a: PubKey,
-    pub token_mint_b: PubKey,
+    pub maker: Pubkey,
+    pub token_mint_a: Pubkey,
+    pub token_mint_b: Pubkey,
+    pub token_b_wanted_amount: u64,
     pub bump: u8,
 } 
